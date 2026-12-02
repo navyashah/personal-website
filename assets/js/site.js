@@ -27,7 +27,8 @@ const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').match
   document.documentElement.style.setProperty('--display', options[pick][1]);
   document.querySelectorAll('a[href]').forEach(a => {
     const href = a.getAttribute('href');
-    if (href && href.endsWith('.html') || /\.html#/.test(href || '')) {
+    // internal page links only (clean URLs, no file extension), not assets, anchors or other sites
+    if (href && !/^(https?:|mailto:|#)/.test(href) && !/\.[a-z0-9]+([?#]|$)/i.test(href)) {
       const [path, hash] = href.split('#');
       a.setAttribute('href', `${path}?type=${pick}${hash ? '#' + hash : ''}`);
     }
