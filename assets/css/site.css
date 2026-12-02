@@ -12,7 +12,7 @@
   --accent-soft: rgba(194, 65, 12, .07);
   --accent-line: rgba(194, 65, 12, .35);
 
-  --display: 'Newsreader', Georgia, serif;
+  --display: 'Fraunces', Georgia, serif;
   --sans: 'Hanken Grotesk', system-ui, -apple-system, sans-serif;
 
   --gutter: clamp(16px, 4vw, 48px);

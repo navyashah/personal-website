@@ -1,1 +1,4 @@
 node_modules/
+
+# Internal Ren design spec (PR numbers, flags, file paths); screens are exported to media/ren-live/
+work/ren-live-loop.html

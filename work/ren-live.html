@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ren Live · Navya Shah</title>
+  <meta name="description" content="Designing Ren Live start to finish: prep, coaching in the meeting, a page for every meeting, and what carries into the next one.">
+  <link rel="icon" type="image/png" href="../media/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css?v=6">
+  <link rel="stylesheet" href="../assets/css/case.css?v=9">
+  <link rel="stylesheet" href="../assets/css/studio.css?v=22">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="nav">
+  <a class="nav-home" href="/"><span class="up">../</span>Navya Shah</a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="/#work">Work</a>
+    <a href="/#about">About</a>
+    <a href="/#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="content" class="case-page">
+  <header class="cs-head">
+    <div class="cs-grid">
+      <h1>Ren Live</h1>
+      <div class="cs-col">
+        <ul><li>Desktop app</li><li>Ren on the web</li><li>Summary email</li></ul>
+      </div>
+      <div class="cs-col">
+        
+        <ul><li>Sole PM</li><li>All of the design</li><li>Spec for engineering</li></ul>
+      </div>
+      <div class="cs-col">
+        <p class="cs-status"><span class="verify">Ren Live launched Nov 2026. The loop is in build.</span></p>
+        <p style="margin-top:8px"><a href="https://tryren.com/live" target="_blank" rel="noopener">tryren.com/live ↗</a></p>
+      </div>
+    </div>
+  </header>
+
+  <div class="cs-hero">
+    <div data-player="4200" data-pan="off" data-hover-pause="false">
+      <div class="stage stage--live">
+        <div class="device"><div class="screen">
+          <figure class="slide on"><img src="../media/ren-live/page-1on1-notes.webp" alt="The meeting page for a 1:1 with Maya: summary, what was covered with times, and next steps" width="1600" height="1606" fetchpriority="high" decoding="async"></figure>
+          <figure class="slide"><img src="../media/ren-live/live-1on1-1.webp" alt="Ren Live during a 1:1: agenda items ticking off with Ren's coaching beside them" width="1600" height="1040" loading="lazy" decoding="async"></figure>
+          <figure class="slide"><img src="../media/ren-live/prep-1on1.webp" alt="The 1:1 prep page: what's open from last time and what to bring" width="1600" height="2004" loading="lazy" decoding="async"></figure>
+          <figure class="slide"><img src="../media/ren-live/home-app.webp" alt="Ren Live with no meeting open: ready to read, coming up, and past meetings" width="1600" height="1175" loading="lazy" decoding="async"></figure>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="case">
+    <nav class="toc" aria-label="On this page">
+      <a class="back" href="/#work">← All work</a>
+      <ol>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#problem">Where it stopped</a></li>
+        <li><a href="#loop">The loop</a></li>
+        <li><a href="#kinds">Three kinds of meeting</a></li>
+        <li><a href="#page">The meeting page</a></li>
+        <li><a href="#everywhere">Where it shows up</a></li>
+        <li><a href="#lists">Saved checklists</a></li>
+        <li><a href="#decisions">Decisions</a></li>
+        <li><a href="#next">What's next</a></li>
+      </ol>
+    </nav>
+
+    <div class="case-body">
+      <section id="overview" aria-label="Overview">
+        <p class="lede">Ren Live coached managers during a 1:1, but once the call ended most of what it knew went nowhere. I designed one loop around every meeting: prep, the meeting itself, a page for each meeting, and what carries into the next one.</p>
+      </section>
+
+      <section id="problem" aria-labelledby="problem-title">
+        <h2 class="statement" id="problem-title">Where it stopped</h2>
+        <p class="lede">Ren Live is a desktop app that sits with a manager in a 1:1 and coaches them while they talk. Once it was out, two gaps were obvious.</p>
+        <p>First, what happened after the call was scattered. The wrap-up lived in the app, saved only on that computer. The summary went to an inbox. Nothing carried into the next conversation with the same person.</p>
+        <p>Second, people wanted it for more than 1:1s: team meetings, client calls, vendor calls, interviews. Building a separate feature for each would have split Ren into pieces.</p>
+        <p>So I designed the whole thing as one loop and made the rest of the app point at it. I own the design end to end, from the first screen to the spec engineering builds from.</p>
+      </section>
+
+      <section id="loop" aria-labelledby="loop-title">
+        <h2 class="statement" id="loop-title">The loop</h2>
+        <p>Every meeting gets one doc. Ren ticks it off and coaches you during the call, and afterwards it becomes the meeting page.</p>
+        <ol class="loopd" aria-label="The four steps">
+          <li><span class="n">1</span><b>Prep</b><span>The prep page, or a checklist of what to cover</span></li>
+          <li><span class="n">2</span><b>In the meeting</b><span>Ren ticks it off and coaches beside it</span></li>
+          <li><span class="n">3</span><b>Meeting page</b><span>Notes, transcript, and coaching only you see</span></li>
+          <li><span class="n">4</span><b>Look back</b><span>Card stack, Activity, Ren Live</span></li>
+        </ol>
+        <div class="loop-return-wrap" aria-hidden="true"><div class="line"></div><p>What’s still open carries into the next prep</p></div>
+
+        <div class="walk" data-player="6200" aria-roledescription="walkthrough" aria-label="Ren Live, one 1:1 from start to finish">
+          <ol class="walk-steps">
+            <li><button type="button"><span class="bar"><i></i></span><span class="lbl">Prep</span></button></li>
+            <li><button type="button"><span class="bar"><i></i></span><span class="lbl">Setup</span></button></li>
+            <li><button type="button"><span class="bar"><i></i></span><span class="lbl">Consent</span></button></li>
+            <li><button type="button"><span class="bar"><i></i></span><span class="lbl">Coaching</span></button></li>
+            <li><button type="button"><span class="bar"><i></i></span><span class="lbl">Pace</span></button></li>
+            <li><button type="button"><span class="bar"><i></i></span><span class="lbl">Close</span></button></li>
+            <li><button type="button"><span class="bar"><i></i></span><span class="lbl">Email</span></button></li>
+            <li><button type="button"><span class="bar"><i></i></span><span class="lbl">Stack</span></button></li>
+            <li><button type="button"><span class="bar"><i></i></span><span class="lbl">Page</span></button></li>
+            <li><button type="button"><span class="bar"><i></i></span><span class="lbl">Look back</span></button></li>
+          </ol>
+          <div class="stage stage--live">
+            <div class="device"><div class="screen">
+              <figure class="slide on" data-t="The prep page" data-d="A 1:1 keeps the prep page Ren already makes: what’s open from last time, where their plan is, what to bring, and a line to open with. I added private notes that follow you into the call."><img src="../media/ren-live/prep-1on1.webp" alt="1:1 prep page for Maya: last 1:1, where the plan is, what to bring, how you could open, and your notes" width="1600" height="2004" decoding="async"></figure>
+              <figure class="slide" data-t="Or set it up as the call starts" data-d="No prep? The app asks what kind of meeting it is. Ren guesses from who’s on the invite, and one tap changes it."><img src="../media/ren-live/prep-callstart.webp" alt="Ren Live setup: pick 1:1, team meeting or outside call, who it's with, and the length" width="1600" height="909" loading="lazy" decoding="async"></figure>
+              <figure class="slide" data-t="Tell the room first" data-d="Before Ren listens, you tell the others with words ready to copy, then confirm you did. Each meeting keeps a record of it."><img src="../media/ren-live/live-1on1-0.webp" alt="Before listening: ready words to tell the others that Ren is on, with Copy and I've told them" width="1600" height="842" loading="lazy" decoding="async"></figure>
+              <figure class="slide" data-t="Ticks it off, coaches beside it" data-d="Topics tick off as they come up, in any order. Ren’s nudges sit beside them with the minute they were said."><img src="../media/ren-live/live-1on1-1.webp" alt="Eight minutes in: one topic covered, Ren suggests asking where they get stuck before offering a fix" width="1600" height="1040" loading="lazy" decoding="async"></figure>
+              <figure class="slide" data-t="Keeps an eye on the time" data-d="The top of the panel tracks time and topics left, so the last topic doesn’t get squeezed. Next steps appear as people agree to them."><img src="../media/ren-live/live-1on1-2.webp" alt="Nineteen minutes in: on pace with two topics left, next steps filling in" width="1600" height="1166" loading="lazy" decoding="async"></figure>
+              <figure class="slide" data-t="The close" data-d="When the call ends, Ren names one moment with its time, one thing to try next time, and what’s still open."><img src="../media/ren-live/live-1on1-3.webp" alt="The close: the moment at 10:10, try next time, and the conference budget still open" width="1600" height="1005" loading="lazy" decoding="async"></figure>
+              <figure class="slide" data-t="The summary email" data-d="Only the person who ran the meeting gets it: who spoke how much, how it sounded, the moment, what’s still open and Ren’s nudges with their times."><img src="../media/ren-live/email-1on1.webp" alt="Summary email: who spoke how much, how it sounded, the moment, still open, and Ren's nudges" width="1600" height="1622" loading="lazy" decoding="async"></figure>
+              <figure class="slide" data-t="A card on your stack" data-d="The write-up arrives the way a Zoom recap does today, as a card on your stack, and it counts as your 1:1."><img src="../media/ren-live/stack-yours.webp" alt="A Ren Live write-up card on the Today stack, counted as the November 1:1 with Maya" width="1600" height="936" loading="lazy" decoding="async"></figure>
+              <figure class="slide" data-t="One page per meeting" data-d="Notes, Transcript, and Your coaching. The notes are the only part you can share. It’s made when the call ends, so there’s nothing to save or file."><img src="../media/ren-live/page-1on1-notes.webp" alt="The meeting page: summary, what was covered with times, next steps and your notes" width="1600" height="1606" loading="lazy" decoding="async"></figure>
+              <figure class="slide" data-t="Ren Live, between meetings" data-d="What’s ready to read, what’s coming up with its kind, and every past meeting, split into Mine and Shared with me."><img src="../media/ren-live/home-app.webp" alt="Ren Live with no meeting open: ready to read, coming up Friday, start now, and past meetings" width="1600" height="1175" loading="lazy" decoding="async"></figure>
+            </div></div>
+          </div>
+          <div class="walk-cap">
+            <div class="txt-slot" aria-live="polite"></div>
+            <div class="walk-ctrl">
+              <button type="button" data-prev aria-label="Previous screen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>
+              <button type="button" data-toggle aria-label="Pause"><svg class="pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="4" y="3" width="2.6" height="10" rx="1"/><rect x="9.4" y="3" width="2.6" height="10" rx="1"/></svg><svg class="play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 3.2v9.6c0 .5.5.8.9.5l7-4.8a.6.6 0 0 0 0-1L5.9 2.7c-.4-.3-.9 0-.9.5Z"/></svg></button>
+              <button type="button" data-next aria-label="Next screen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="kinds" aria-labelledby="kinds-title">
+        <h2 class="statement" id="kinds-title">Three kinds of meeting</h2>
+        <p>The kind of meeting comes first: 1:1, team meeting, or outside call. A 1:1 keeps the prep page. A team meeting or an outside call gets a checklist instead: the things you want covered, which a saved checklist can fill in one step. Everything after that, from the live panel to the meeting page, works the same way.</p>
+        <div class="walk walk--tabs" data-player data-autoplay="false">
+          <ol class="walk-steps" aria-label="Kind of meeting">
+            <li><button type="button">1:1</button></li>
+            <li><button type="button">Team meeting</button></li>
+            <li><button type="button">Outside call</button></li>
+          </ol>
+          <div class="stage stage--live">
+            <div class="device"><div class="screen">
+              <figure class="slide on" data-t="1:1: the prep page" data-d="What’s open with this person, where their plan is, and what to bring."><img src="../media/ren-live/prep-1on1.webp" alt="1:1 prep page" width="1600" height="2004" loading="lazy" decoding="async"></figure>
+              <figure class="slide" data-t="Team meeting: a checklist" data-d="Ren reads the room before the call (a big group, and you’re not running it) and coaches you on holding your seat."><img src="../media/ren-live/prep-team.webp" alt="Team meeting prep: Ren's read and a four-item checklist for Q1 planning" width="1600" height="1416" loading="lazy" decoding="async"></figure>
+              <figure class="slide" data-t="Outside call: a checklist" data-d="A first call with a vendor, filled in from a saved list in one step."><img src="../media/ren-live/prep-outside.webp" alt="Outside call prep for a first call with Brightpath Studio, with a checklist of what to cover" width="1600" height="1660" loading="lazy" decoding="async"></figure>
+            </div></div>
+          </div>
+          <div class="walk-cap"><div class="txt-slot" aria-live="polite"></div></div>
+        </div>
+        <div class="sfig-pair sfig">
+          <div class="stage stage--live"><div class="device"><div class="screen"><img src="../media/ren-live/live-team-1.webp" alt="Ren Live in a team meeting: checklist items ticking off with coaching beside them" width="1600" height="947" loading="lazy" decoding="async"></div></div></div>
+          <div class="stage stage--live"><div class="device"><div class="screen"><img src="../media/ren-live/live-outside-1.webp" alt="Ren Live on an outside call: checklist items ticking off with coaching beside them" width="1600" height="1140" loading="lazy" decoding="async"></div></div></div>
+        </div>
+        <p class="label" style="margin-top:12px">The same live panel in a team meeting (left) and an outside call (right).</p>
+      </section>
+
+      <section id="page" aria-labelledby="page-title">
+        <h2 class="statement" id="page-title">The meeting page</h2>
+        <p>Every meeting gets a page with three tabs. <strong>Notes</strong> is the summary, what was covered and next steps. <strong>Transcript</strong> names who said what. <strong>Your coaching</strong> is the close: one moment with its time, one thing to try, and what’s still open, which carries into the next prep. A page someone shares with you looks different: it says who it’s from, shows the notes only, and is already saved to your notes.</p>
+        <div class="walk walk--tabs" data-player data-autoplay="false">
+          <ol class="walk-steps" aria-label="Meeting page view">
+            <li><button type="button">Notes</button></li>
+            <li><button type="button">Transcript</button></li>
+            <li><button type="button">Your coaching</button></li>
+            <li><button type="button">What Maya sees</button></li>
+          </ol>
+          <div class="stage stage--live">
+            <div class="device"><div class="screen">
+              <figure class="slide on" data-t="Notes" data-d="The one tab that can be shared: summary, what was covered with times, and next steps."><img src="../media/ren-live/page-1on1-notes.webp" alt="Meeting page, Notes tab" width="1600" height="1606" loading="lazy" decoding="async"></figure>
+              <figure class="slide" data-t="Transcript" data-d="Who spoke how much, how the conversation sounded, and the full transcript with speaker names."><img src="../media/ren-live/page-1on1-transcript.webp" alt="Meeting page, Transcript tab: who spoke how much and how it sounded" width="1600" height="1783" loading="lazy" decoding="async"></figure>
+              <figure class="slide" data-t="Your coaching" data-d="Only you see it. The moment, what to try, what’s still open, and every time Ren spoke up, linked to the transcript."><img src="../media/ren-live/page-1on1-coaching.webp" alt="Meeting page, Your coaching tab: the moment, try next time, still open, and where Ren spoke up" width="1600" height="1862" loading="lazy" decoding="async"></figure>
+              <figure class="slide" data-t="What Maya sees" data-d="When you share, the other person gets the notes only, marked with who sent them, already saved to their notes."><img src="../media/ren-live/page-maya.webp" alt="The shared view of the meeting page, showing notes only and who shared it" width="1600" height="1552" loading="lazy" decoding="async"></figure>
+            </div></div>
+          </div>
+          <div class="walk-cap"><div class="txt-slot" aria-live="polite"></div></div>
+        </div>
+      </section>
+
+      <section id="everywhere" aria-labelledby="everywhere-title">
+        <h2 class="statement" id="everywhere-title">Where it shows up</h2>
+        <p>Nobody should have to remember where a meeting went. Write-ups, shared notes, and lists colleagues send you sit in Activity next to briefs and Zoom recaps, under two new filters, and search covers titles, people, and what was said. If you share your notes, they land on the other person’s card stack first.</p>
+        <figure class="sfig">
+          <div class="stage stage--live"><div class="device"><div class="screen tall"><img src="../media/ren-live/activity.webp" alt="Activity: Ren Live write-ups and shared notes next to briefs and meeting recaps, with filters and search" width="1600" height="1386" loading="lazy" decoding="async"></div></div></div>
+          <figcaption>Activity: Ren Live write-ups and notes shared with you, next to everything else Ren already sends.</figcaption>
+        </figure>
+        <figure class="sfig">
+          <div class="stage stage--live"><div class="device"><div class="screen tall"><img src="../media/ren-live/stack-maya.webp" alt="Maya's card stack: a Shared with you card from Jordan, already saved to her notes" width="1600" height="878" loading="lazy" decoding="async"></div></div></div>
+          <figcaption>Maya’s stack after Jordan shares: a “Shared with you” card, already saved to her notes.</figcaption>
+        </figure>
+      </section>
+
+      <section id="lists" aria-labelledby="lists-title">
+        <h2 class="statement" id="lists-title">Saved checklists</h2>
+        <p>A checklist can be saved at the close or from setup, and you start from it next time. You can send a colleague a copy, and from then on it’s theirs. I set four rules for sharing them:</p>
+        <figure class="sfig">
+          <div class="stage stage--live"><div class="device"><div class="screen tall"><img src="../media/ren-live/lists.webp" alt="Your checklists: saved lists grouped by team meeting and outside call, with a vendor first call list open" width="1600" height="959" loading="lazy" decoding="async"></div></div></div>
+        </figure>
+        <ul class="rules">
+          <li><b>The copy is theirs.</b> Edits on either side don’t sync.</li>
+          <li><b>You see nothing about how it’s used.</b> Not whether it was opened, on which calls, or what was ticked.</li>
+          <li><b>Only the list is sent.</b> Never a transcript, a close, or anything Ren said.</li>
+          <li><b>Nobody can push a list.</b> No one can put a list on someone else’s calls or make it required.</li>
+        </ul>
+      </section>
+
+      <section id="decisions" aria-labelledby="decisions-title">
+        <h2 class="statement" id="decisions-title">Decisions</h2>
+        <ul class="decisions">
+          <li><span><b>Ask before anything listens.</b> The host tells the others with ready words and confirms it, and every meeting keeps a record. A member can opt out of being transcribed, and the server holds to that at the start, the close, and the save.</span></li>
+          <li><span><b>Sharing stops at the notes.</b> The transcript, the coaching, and your own notes never leave the page. The coaching is only for the person who ran the meeting.</span></li>
+          <li><span><b>One loop, three kinds.</b> The kind of meeting changes what the doc holds and what Ren coaches on. It never creates a separate product.</span></li>
+          <li><span><b>Lists come from people, types come from the org.</b> Later, an org can add its own meeting types, like a standup or a sales call, but only where the coaching needs to differ. A type never carries a required list.</span></li>
+          <li><span><b>Interviews coach the interviewer.</b> Ren helps the person asking the questions and never rates the candidate.</span></li>
+        </ul>
+        <figure class="sfig">
+          <div class="stage stage--live"><div class="device"><div class="screen tall"><img src="../media/ren-live/org.webp" alt="Meeting types settings: an org's own types under each kind, and what Ren coaches on for a sales call" width="1600" height="1432" loading="lazy" decoding="async"></div></div></div>
+          <figcaption>Later, org types: a sales call under Outside call changes what Ren coaches on. There’s no list here; lists come from people.</figcaption>
+        </figure>
+      </section>
+
+      <section id="next" aria-labelledby="next-title">
+        <h2 class="statement" id="next-title">What’s next</h2>
+        <p>Shortly before a meeting on your calendar, a small prompt asks whether to start Ren Live. It shows the kind Ren picked and anything you prepped, so one click starts the right session. Nothing listens until you say yes and tell the others.</p>
+        <figure class="sfig">
+          <div class="stage stage--live"><div class="device"><div class="screen tall"><img src="../media/ren-live/prompt-before.webp" alt="A prompt over the Zoom waiting room: 1:1 with Maya starts in 1 minute, Start Ren Live or Not now" width="1600" height="631" loading="lazy" decoding="async"></div></div></div>
+        </figure>
+        <h3 style="margin-top:48px">Questions I’m still working through</h3>
+        <ol class="qs">
+          <li><span><b>Sharing notes.</b> Whether the person who ran a meeting can share its notes, or only checklists. This needs agreeing with engineering before either gets built.</span></li>
+          <li><span><b>Delete.</b> The desktop app can delete a past meeting today. The meeting page can’t. Keep it in the app, or take it&nbsp;out?</span></li>
+          <li><span><b>The email and the card stack.</b> Both by default, or let people choose one?</span></li>
+          <li><span><b>People without Ren.</b> When a team meeting’s notes go to people who aren’t on Ren, should they get an email with the notes, or an invite?</span></li>
+        </ol>
+      </section>
+    </div>
+  </div>
+
+  <nav class="next-case" aria-label="Next project">
+    <a href="ren.html">
+      <span><span class="label">Next project</span><span class="t">Ren app redesign</span></span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+  </nav>
+</main>
+
+<script src="../assets/js/site.js?v=9"></script>
+<script src="../assets/js/studio.js?v=4"></script>
+</body>
+</html>

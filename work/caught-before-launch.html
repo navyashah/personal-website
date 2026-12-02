@@ -8,10 +8,11 @@
   <link rel="icon" type="image/png" href="../media/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/site.css?v=6">
   <link rel="stylesheet" href="../assets/css/demos.css">
   <link rel="stylesheet" href="../assets/css/case.css?v=9">
+  <link rel="stylesheet" href="../assets/css/studio.css?v=22">
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -24,11 +25,14 @@
   </nav>
 </header>
 <main id="content" class="case-page">
-<div class="case-head2">
-  <p class="kicker">05 · Spin.AI and Quantech</p>
-  <h1>Three problems I caught early, <em>before customers ever hit them</em></h1>
-  <a class="pcard-ext case-ext" href="#api">Try the demo ↓</a>
-</div>
+<header class="cs-head">
+  <div class="cs-grid">
+    <h1>Caught before launch</h1>
+    <div class="cs-col"><ul><li>PM intern, Spin.AI</li><li>Product ops intern, Quantech</li></ul></div>
+    <div class="cs-col"><ul><li>Security</li><li>B2B SaaS</li></ul></div>
+    <div class="cs-col"><p class="cs-status">Shipped, 2025–26</p><p style="margin-top:8px"><a href="#api">Try the demo</a></p></div>
+  </div>
+</header>
 <div class="case">
   <nav class="toc" aria-label="On this page">
     <a class="back" href="/#work">← All work</a>
@@ -41,12 +45,11 @@
     </ol>
   </nav>
   <article class="case-body">
-    <section id="intro" aria-labelledby="intro-title">
-      <div class="intro2"><div class="intro2-text"><span class="eyebrow">Intro</span><p>Before Ren, I worked on product teams at two <b>security-minded startups</b>. The work I’m proudest of is noticing something was wrong <b>before a customer did</b>, and getting it fixed while it was still small.</p><p>Everything below is redrawn generically. None of it is from either company’s product.</p></div><aside class="intro2-side"><div class="chip-group"><span class="eyebrow">Role</span><div class="chips"><span class=chip2>PM intern</span><span class=chip2>Product ops intern</span></div></div><div class="chip-group"><span class="eyebrow">Status</span><div class="chips"><span class=chip2>Shipped</span><span class=chip2>2025–26</span></div></div><div class="chip-group"><span class="eyebrow">Type</span><div class="chips"><span class=chip2>Security</span><span class=chip2>B2B SaaS</span></div></div><div class="chip-group"><span class="eyebrow">Companies</span><div class="chips"><span class=chip2>Spin.AI</span><span class=chip2>Quantech</span></div></div></aside></div><div class="psr"><div class="psr-card"><span class="psr-ic">!</span><h3>Problem</h3><p>A slow log-out workaround, client data kept apart <b>only by the screen</b>, and scans that <b>failed without an error</b>.</p></div><div class="psr-card"><span class="psr-ic">✎</span><h3>Solution</h3><p>An <b>in-app account switcher</b>, a <b>server-side check</b> on every request, and a <b>completeness check</b> right after scanning.</p></div><div class="psr-card"><span class="psr-ic">✦</span><h3>Results</h3><p><b>Both Quantech fixes shipped before launch</b>, and my switcher <b>became Spin.AI’s fix</b>.</p></div></div>
+    <section id="intro" aria-label="Intro">
+      <div class="intro2"><div class="intro2-text"><p>Before Ren, I worked on product teams at two <b>security-minded startups</b>. The work I’m proudest of is noticing something was wrong <b>before a customer did</b>, and getting it fixed while it was still small.</p><p>Everything below is redrawn generically. None of it is from either company’s product.</p></div></div><div class="psr"><div class="psr-card"><p class="psr-k">Problem</p><p>A slow log-out workaround, client data kept apart <b>only by the screen</b>, and scans that <b>failed without an error</b>.</p></div><div class="psr-card"><p class="psr-k">Solution</p><p>An <b>in-app account switcher</b>, a <b>server-side check</b> on every request, and a <b>completeness check</b> right after scanning.</p></div><div class="psr-card"><p class="psr-k">Results</p><p><b>Both Quantech fixes shipped before launch</b>, and my switcher <b>became Spin.AI’s fix</b>.</p></div></div>
     </section>
     <section id="spin" aria-labelledby="spin-title">
-      <span class="eyebrow">Spin.AI</span>
-      <h2 class="statement" id="spin-title">Switching client accounts meant logging out</h2>
+      <h2 class="statement" id="spin-title">Spin.AI: switching client accounts meant logging out</h2>
       <p>Spin.AI protects Google Workspace and Microsoft 365 from data loss. Solutions engineers had to log out and back in to switch between client accounts. I confirmed with customer success that it was a real, repeated pain, then designed the in-app switcher that became the fix. Try both:</p>
       <div class="demo switch-demo ui" id="switch-demo" data-state="before">
         <div class="demo-head">
@@ -66,8 +69,7 @@
       <p style="margin-top:24px">The rest of my time at Spin was bigger, slower work. I defined requirements for a partner controls feature, mapped how a partner’s configuration would interact with platform settings, and wrote the BRD engineering built from. I also analyzed more than 20 SaaS products and built over 100 security control mappings that fed the roadmap and the controls library partners use.</p>
     </section>
     <section id="api" aria-labelledby="api-title">
-      <span class="eyebrow">Quantech</span>
-      <h2 class="statement" id="api-title">Client data was only kept apart by the screen</h2>
+      <h2 class="statement" id="api-title">Quantech: client data was only kept apart by the screen</h2>
       <p>Quantech builds tax software for accounting firms that handle sensitive client data. Before launch, I noticed firms were only kept apart by the screen, not by the system behind it. I proved it through the API, documented it, and engineering fixed it before launch. Try both routes:</p>
       <div class="demo api-demo ui" id="api-demo" data-state="before">
         <div class="demo-head">
@@ -97,8 +99,7 @@
       </div>
     </section>
     <section id="ocr" aria-labelledby="ocr-title">
-      <span class="eyebrow">Quantech</span>
-      <h2 class="statement" id="ocr-title">A scan that failed without saying so</h2>
+      <h2 class="statement" id="ocr-title">Quantech: a scan that failed without saying so</h2>
       <p>In the logs, I found scans that came back incomplete without any error, so bad data looked like good data. I specified a check right after scanning that tells the user immediately.</p>
       <div class="ocr-flow" aria-label="Scan, extract, then a completeness check that either continues or flags the scan"><span>Upload</span><i>→</i><span>OCR extract</span><i>→</i><span class="check">Completeness check</span><i>→</i><span class="split"><b>Complete</b> continue<br><b>Incomplete</b> flag to the user</span></div>
     </section>
@@ -110,10 +111,15 @@
 
   </article>
 </div>
-<div class="next-carousel" aria-label="More projects"><div class="nc-track"><a class="nc-item" href="ren.html"><span class="nc-label">Next project</span><span class="nc-title">Ren app redesign</span><span class="nc-thumb"><img src="../media/ren/dial-after-board.webp" alt=""></span></a><a class="nc-item" href="ren-website.html"><span class="nc-label">Next project</span><span class="nc-title">Ren website relaunch</span><span class="nc-thumb"><img src="../media/website/now-hero.webp" alt=""></span></a><a class="nc-item" href="local.html"><span class="nc-label">Next project</span><span class="nc-title">Local</span><span class="nc-thumb"><img src="../media/local/hero.webp" alt=""></span></a><a class="nc-item" aria-hidden="true" tabindex="-1" href="ren.html"><span class="nc-label">Next project</span><span class="nc-title">Ren app redesign</span><span class="nc-thumb"><img src="../media/ren/dial-after-board.webp" alt=""></span></a><a class="nc-item" aria-hidden="true" tabindex="-1" href="ren-website.html"><span class="nc-label">Next project</span><span class="nc-title">Ren website relaunch</span><span class="nc-thumb"><img src="../media/website/now-hero.webp" alt=""></span></a><a class="nc-item" aria-hidden="true" tabindex="-1" href="local.html"><span class="nc-label">Next project</span><span class="nc-title">Local</span><span class="nc-thumb"><img src="../media/local/hero.webp" alt=""></span></a></div></div>
+<nav class="next-case" aria-label="Next project">
+  <a href="ren-live.html">
+    <span><span class="label">Next project</span><span class="t">Ren Live</span></span>
+    <span class="arrow" aria-hidden="true">→</span>
+  </a>
+</nav>
 
 </main>
-<script src="../assets/js/site.js?v=2"></script>
+<script src="../assets/js/site.js?v=9"></script>
 <script src="../assets/js/demos.js"></script>
 </body>
 </html>

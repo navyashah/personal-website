@@ -14,6 +14,10 @@ const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').match
     bodoni: ['Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600', "'Bodoni Moda', serif"],
     fraunces: ['Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600', "'Fraunces', serif"],
     instrument: ['Instrument+Serif:ital@0;1', "'Instrument Serif', serif"],
+    garamond: ['EB+Garamond:ital,wght@0,400..600;1,400..600', "'EB Garamond', serif"],
+    young: ['Young+Serif', "'Young Serif', serif"],
+    petrona: ['Petrona:ital,wght@0,300..600;1,300..600', "'Petrona', serif"],
+    newsreader: ['Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600', "'Newsreader', serif"],
   };
   if (!pick || !options[pick]) return;
   const link = document.createElement('link');
@@ -236,10 +240,12 @@ document.querySelectorAll('.pcard-media').forEach(media => {
 (function rippleGrid() {
   const hero = document.querySelector('.hero'), cv = hero && hero.querySelector('.hero-grid');
   if (!cv) return;
-  const ctx = cv.getContext('2d'), GAP = 30, SPEED = 0.28, LIFE = 1500, BAND = 34;
-  let w, h, dpr, dots = [], waves = [], last = 0, lx = -999, ly = -999, raf = 0;
+  const ctx = cv.getContext('2d'), GAP = 18, SPEED = 0.3, LIFE = 1700, BAND = 46;
+  let w, h, dpr, dots = [], waves = [], last = 0, lx = -999, ly = -999, raf = 0, idle = 0, seen = true;
   function size() {
-    dpr = Math.min(devicePixelRatio || 1, 2); w = hero.clientWidth; h = hero.clientHeight;
+    dpr = Math.min(devicePixelRatio || 1, 2); w = hero.clientWidth;
+    // the field runs past the hero into the work section (--ext in CSS) and fades out there
+    h = hero.clientHeight + Math.round(Math.min(260, Math.max(160, innerHeight * .22)));
     cv.width = w * dpr; cv.height = h * dpr; cv.style.width = w + 'px'; cv.style.height = h + 'px';
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0); dots = [];
     for (let y = GAP / 2; y < h; y += GAP) for (let x = GAP / 2; x < w; x += GAP) dots.push([x, y]);
@@ -254,9 +260,9 @@ document.querySelectorAll('.pcard-media').forEach(media => {
         const age = t - v.t, r = age * SPEED, d = Math.hypot(x - v.x, y - v.y), k = 1 - Math.abs(d - r) / BAND;
         if (k > 0) e = Math.max(e, k * (1 - age / LIFE) * v.s);
       }
-      const fade = Math.min(1, (h - y) / (h * .35) + .25);
-      ctx.fillStyle = e > 0.02 ? `rgba(194,65,12,${Math.min(.85, 0.25 + e * .7) * fade})` : `rgba(28,28,28,${.13 * fade})`;
-      ctx.beginPath(); ctx.arc(x, y, 1 + e * 1.1, 0, 6.283); ctx.fill();
+      const fade = 1; // edges fade in CSS (mask on .hero-grid)
+      ctx.fillStyle = e > 0.02 ? `rgba(194,65,12,${Math.min(.95, 0.3 + e * .75) * fade})` : `rgba(28,28,28,${.24 * fade})`;
+      ctx.beginPath(); ctx.arc(x, y, 1.1 + e * 1.4, 0, 6.283); ctx.fill();
     }
     raf = waves.length ? requestAnimationFrame(draw) : 0;
   }
@@ -264,12 +270,21 @@ document.querySelectorAll('.pcard-media').forEach(media => {
   if (!reduceMotion) {
     hero.addEventListener('pointermove', e => {
       const r = hero.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, t = performance.now();
-      if (t - last > 120 && Math.hypot(x - lx, y - ly) > 30) { wave(x, y, .7); last = t; lx = x; ly = y; }
+      if (t - last > 80 && Math.hypot(x - lx, y - ly) > 22) { wave(x, y, .8); last = t; lx = x; ly = y; }
+      idle = t;
     });
     hero.addEventListener('pointerdown', e => { const r = hero.getBoundingClientRect(); wave(e.clientX - r.left, e.clientY - r.top, 1); });
-    setTimeout(() => wave(w * .72, h * .5, .8), 700);
+    setTimeout(() => wave(w * .72, h * .5, .9), 700);
+    // A soft ripple every few seconds while nobody is moving over the hero
+    if ('IntersectionObserver' in window) new IntersectionObserver(([en]) => { seen = en.isIntersecting; }).observe(hero);
+    setInterval(() => {
+      if (!seen || document.hidden || performance.now() - idle < 4000) return;
+      wave(w * (.45 + Math.random() * .5), h * (.15 + Math.random() * .6), .65);
+    }, 3800);
   }
-  addEventListener('resize', size); size();
+  // re-measure whenever the hero changes height (web fonts landing, wrapping)
+  if ('ResizeObserver' in window) new ResizeObserver(() => size()).observe(hero); else addEventListener('resize', size);
+  size();
 })();
 
 /* ── Mockups: switch every prototype screen between light and dark ── */
